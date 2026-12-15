@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#07130f">
+<title>TombBites: weekly meal prep on a budget</title>
+<meta name="description" content="Pick your UK supermarket, your budget and your meats. Get a week of meal prep ideas and a shopping list.">
+<style>
+:root{--bg:#07130f;--card:#0f221b;--line:#1c3a2f;--ink:#effaf5;--soft:#9bb8ab;--acc:#34d399;--on:#052e1f}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(120% 60% at 50% -10%,#0d3a2a 0,var(--bg) 60%) no-repeat,var(--bg);color:var(--ink);font:400 17px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom)}
+main{max-width:34rem;margin:auto;padding:0 1.25rem 3rem}
+.logo{display:flex;align-items:center;gap:.6rem;padding:1.4rem 0 0;font-weight:800;letter-spacing:-.02em;font-size:1.15rem}
+.logo i{width:2.2rem;height:2.2rem;border-radius:.65rem;background:var(--acc);color:var(--on);display:grid;place-items:center;font-style:normal;font-size:1.2rem}
+.hero{text-align:center;padding:3rem 0 1.5rem}
+.hero h1{font-size:clamp(2.2rem,9vw,3.1rem);line-height:1.05;letter-spacing:-.035em;margin:0 0 1rem;font-weight:800}
+.hero h1 em{font-style:normal;color:var(--acc)}
+.hero p{margin:0 auto 1.8rem;color:var(--soft);max-width:26rem}
+.btn{display:block;text-align:center;text-decoration:none;font-weight:700;border-radius:1rem;padding:1.05rem 1.2rem;margin:.7rem 0;font-size:1.05rem}
+.btn.main{background:var(--acc);color:var(--on);box-shadow:0 10px 30px #34d3992e}
+.btn.ghost{border:1.5px solid var(--line);color:var(--ink);background:#ffffff08}
+.small{font-size:.85rem;color:var(--soft);text-align:center;margin:.2rem 0 0}
+.phone{margin:2.4rem auto 0;width:min(15rem,70%);aspect-ratio:9/17;border-radius:2rem;border:6px solid #1a2e26;background:linear-gradient(#0f221b,#0b1914);padding:1rem .8rem;box-shadow:0 30px 60px #0008}
+.phone b{display:block;font-size:.85rem;margin-bottom:.6rem}
+.row{display:flex;justify-content:space-between;gap:.5rem;background:#ffffff0a;border-radius:.7rem;padding:.55rem .65rem;margin:.4rem 0;font-size:.72rem;color:var(--soft)}
+.row span:last-child{color:var(--acc);font-weight:700}
+.tabs{display:flex;justify-content:space-between;position:relative;margin-top:.9rem;font-size:.6rem;color:var(--soft)}
+h2{font-size:1.2rem;letter-spacing:-.01em;margin:2.8rem 0 1rem}
+.grid{display:grid;gap:.75rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:1.1rem;padding:1rem 1.1rem}
+.card b{display:block;margin-bottom:.15rem}
+.card span{color:var(--soft);font-size:.95rem}
+ol{margin:0;padding:0;list-style:none;counter-reset:s}
+ol li{counter-increment:s;display:flex;gap:.9rem;align-items:flex-start;margin:.8rem 0;color:var(--soft)}
+ol li:before{content:counter(s);flex:none;width:1.8rem;height:1.8rem;border-radius:50%;background:var(--acc);color:var(--on);font-weight:800;display:grid;place-items:center;font-size:.9rem}
+footer{margin-top:3rem;text-align:center;color:var(--soft);font-size:.8rem}
+footer a{color:var(--acc)}
+</style>
+</head>
+<body>
+<main>
+  <div class="logo"><i>🍖</i>TombBites</div>
+
+  <section class="hero">
+    <h1>A week of meals.<br><em>One budget.</em></h1>
+    <p>Pick your UK supermarket, your budget and the meats you like. Get meal prep ideas with and without veg, plus a shopping list with rough prices.</p>
+    <a class="btn main" id="apk" href="#">Download for Android</a>
+    <a class="btn ghost" href="app/">Open in your browser</a>
+    <p class="small">Free. Works on any phone, no account needed.</p>
+
+    <div class="phone" aria-hidden="true">
+      <b>This week · £35</b>
+      <div class="row"><span>Chicken &amp; rice tray bake</span><span>£1.80</span></div>
+      <div class="row"><span>Beef chilli, big batch</span><span>£2.10</span></div>
+      <div class="row"><span>Pork stir fry</span><span>£1.95</span></div>
+      <div class="row"><span>Turkey meatballs</span><span>£1.70</span></div>
+      <div class="tabs"><span>Plan</span><span>Ideas</span><span>Shop</span></div>
+    </div>
+  </section>
+
+  <h2>What you get</h2>
+  <div class="grid">
+    <div class="card"><b>Your supermarket, your budget</b><span>Set a weekly spend in pounds for 1 to 4 people.</span></div>
+    <div class="card"><b>Hundreds of dinner ideas</b><span>Choose the meats you like, with a veg and a no-veg version of each week.</span></div>
+    <div class="card"><b>Tick-off shopping list</b><span>Rough prices as you go, so you know the total before the shop.</span></div>
+  </div>
+
+  <h2>Install on Android</h2>
+  <ol>
+    <li>Tap <strong>Download for Android</strong> and open the file.</li>
+    <li>If asked, allow installs from your browser.</li>
+    <li>Tap <strong>Install</strong>, then open TombBites.</li>
+  </ol>
+
+  <footer>Made by gothwidamoth · <a href="https://github.com/gothwidamoth/TombBites">GitHub</a></footer>
+</main>
+<script>
+(function(){
+  var u=location.hostname.split('.')[0], r=location.pathname.split('/')[1];
+  var a=document.getElementById('apk');
+  a.href='https://github.com/'+(u||'gothwidamoth')+'/'+(r||'TombBites')+'/releases/latest/download/TombBites.apk';
+})();
+</script>
+</body>
+</html>
